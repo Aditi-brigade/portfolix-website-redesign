@@ -1,0 +1,10 @@
+.navbar__gooey {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
